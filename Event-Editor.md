@@ -18,27 +18,39 @@
     xxxx PQxx P=Priority 0x08
               Q=Quest 0x04
 
+
     If event "Type" 1 or 2 is selected! the mask is used as a index to for spawn slot. So there can not be 2 events on screen with the same mask.
     The editor will give you a unique number here when you add a event. It is up to you to arrange them in some cases as needed. 
+
 
 ### Type
     
     Type 0 is commonly used for enemies. The spawning is simplified based on a trash-hold moving left/right to start spawning in that direction. 
     The mask feature is used different see above.
     
+
     Type 1 the mask feature is used the same way as in "Type" 2 events. **But it is a candle only.** As it spawns the ID 
     is wrapped into the SubID of eventID 0x0e. 
     For any event type when the supID range is a collectable it will be dropped on a kill. 
     The money bag (ID 0x22) is special
     since (0x62,0xA2,0xe2) are worth (300,500,700) instead of 200 points. 
 
+
     Type 2 as mentioned the mask feature is used to keep track if the event spawned and the editor will pick a unique number 
     for you when adding a new event. This event always appears in first or second quest and spawns reliably. It is keept
     track off in the current level. For example Candles to not re-spawn so does this type. 
 
 ### Pos
-    Event positions are used to decide when to start sawing and give a initial value. The handler first looks at number then position.
+Event positions are used to decide when to start sawing and give a initial value. The handler first looks at number then position.
 
-### EventID
+### EventID and SubID
+Here is a event [list](https://github.com/bogaa/SC4Ed/wiki/Event-List/_edit) I might update when more questions about editing arise.   
 
-     
+### Unknown
+This is always set to 3 
+
+### Spawn Handler Info
+    There is a initial value set in what direction the events start spawning. Odd number entrances flip this value around. 
+    The handler can not start the list from the middle so the events are loaded till they meat with the player. 
+    So some events will screw things over. Exits might trigger early, bosses start or platforms draw collusion in wrong spots. 
+    So be mindful and try to understand what the game tries to do.
