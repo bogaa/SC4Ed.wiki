@@ -9,8 +9,8 @@ Once the ROM is expanded you can save the file. Then when the editor is closed t
 
 * Open
 * Save/load
-* [ExpandROM]
-* Run [Emulator](https://github.com/bogaa/SC4Ed/wiki/emulator) (or Settings)
+* [ExpandROM]()
+* Run [Emulator](https://github.com/bogaa/SC4Ed/wiki/emulator)
 * Settings (Or click on the gears)
 
 **Editor Menu**
