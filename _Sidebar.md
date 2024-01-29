@@ -4,13 +4,13 @@
 
 [Tile](https://github.com/bogaa/SC4Ed/wiki/Tile-Editor)
 
-[Block](https://github.com/bogaa/SC4Ed/wiki/Block-Editor) Editor 
+[Block](https://github.com/bogaa/SC4Ed/wiki/Block-Editor)
 
-[Scene](https://github.com/bogaa/SC4Ed/wiki/Scene-Editor) Editor 
+[Scene](https://github.com/bogaa/SC4Ed/wiki/Scene-Editor)
 
-[Event](https://github.com/bogaa/SC4Ed/wiki/Event-Editor) Editor
+[Event](https://github.com/bogaa/SC4Ed/wiki/Event-Editor)
 
-[Properties](https://github.com/bogaa/SC4Ed/wiki/Property-Editor) Editor
+[Properties](https://github.com/bogaa/SC4Ed/wiki/Property-Editor)
 
 [Emulator](https://github.com/bogaa/SC4Ed/wiki/emulator)
 
