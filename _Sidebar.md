@@ -2,7 +2,7 @@
 
 [Palette](https://github.com/bogaa/SC4Ed/wiki/palette-editor) 
 
-[Tile](https://github.com/bogaa/SC4Ed/wiki/Tile-Editor) Editor
+[Tile](https://github.com/bogaa/SC4Ed/wiki/Tile-Editor)
 
 [Emulator](https://github.com/bogaa/SC4Ed/wiki/emulator)
 
