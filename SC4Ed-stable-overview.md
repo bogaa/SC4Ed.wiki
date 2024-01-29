@@ -6,7 +6,7 @@
     You can expand the ROM form the File > ExpandRom Dialog.
     Once the ROM is expanded you can save the file. Then when the editor is closed the ROM is saved to the disk.
 
-**File Menu and Settings**
+**File Menu**
 
 * Open
 * Save/load
@@ -29,7 +29,8 @@
 * **B**    _Toggle Background_
 * **D**    _Toggle LevelInfo_                       
 * **E**    _Toggle TileMapNumberView_                              
-* **T**    _Toggle EventView_                           
+* **T**    _Toggle EventView_   
+* **SPACE**    _repeat Last Action_                          
 * **↑↓←→**    _MoveScene and change selected values_
 * **Middle-Mouse-Button**    _relocateEvent_
 
