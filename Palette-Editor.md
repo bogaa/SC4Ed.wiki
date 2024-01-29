@@ -1,5 +1,3 @@
-## Palette Editor
-
 * View pallet colors when hovering over you find the ROM offset where the color is stored along the 2 bytes that make up the color in "15bbp BGR encoding"
 * Double click on a color to open a color window. There you can pick or edit colors. Add to custom color will add the color to a temporary location to the right. 
 * Tip: This is helpful to make a color gradient. Click on it once and space-key will add the next color. (since space repeats last action) So you can move down the slider while pressing space to make a nice gradient. Then add this colors to the palette or use external tools for it. 
