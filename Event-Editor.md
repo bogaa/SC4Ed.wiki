@@ -21,7 +21,7 @@
               Q=Quest 0x04
 
 
-    If event "Type" 1 or 2 is selected! the mask is used as a index to for spawn slot. 
+    If event "Type" 1 or 2 is selected! The mask is used as a index for spawn masking. 
     So there can not be 2 events on screen with the same mask.
     The editor will give you a unique number here when you add a event. 
     It is up to you to arrange them in some cases as needed. 
@@ -30,13 +30,14 @@
 ### Type
     
     Type 0: Is commonly used for enemies. The spawning is simplified based 
-    on a trash-hold moving left/right to start spawning in that direction. 
-    The mask feature is used for secondQuest/spritPriority.
+    on a trash-hold moving left/right for 0x80 pixels to start spawning in 
+    that direction. The mask feature is used for secondQuest/spritPriority.
     
 
     Type 1: The mask feature is used the same way as in "Type" 2 events. 
     The event is a candle. As it spawns the ID 
-    is wrapped into the SubID of eventID 0x0e is used as the main candleID. 
+    is wrapped into the SubID of eventID 0x0e. (CandleMainID)
+ 
     For any event type when the supID range is a collectable it will drop the 
     collectable on a kill. The money bag (ID 0x22) is special
     since (0x62,0xA2,0xe2) are worth (300,500,700) instead of 200 points. 
@@ -44,15 +45,15 @@
 
     Type 2: As mentioned the mask feature is used to keep track of spawn state 
     and the editor will pick a unique number for you when adding a new event. 
-    This event always appears in first or second quest and spawns reliably. 
-    For example Candles to not re-spawn and also not accidentally despawn. 
+    This events always appears in first or second quest and spawns are reliably. 
+    For example Candles do not re-spawn and also not accidentally de-spawn. 
 
 ### Pos
-    Event positions are used to decide when to start sawing and give a initial value. 
-    The handler first looks at number then position.
+    Event positions are used to decide when to start showing and give a initial value. 
+    The handler first looks at event-number then position.
 
 ### EventID and SubID 
-Here is a event [list](https://github.com/bogaa/SC4Ed/wiki/Event-List). I might update when more questions about editing arise.   
+Here is a event [list](https://github.com/bogaa/SC4Ed/wiki/Event-List) I might update when more questions arise about editing.   
 
 ### Unknown
     This is always set to 3 
@@ -65,5 +66,5 @@ Here is a event [list](https://github.com/bogaa/SC4Ed/wiki/Event-List). I might 
     And the events are loaded till they meet with the player. 
     
     Problems with wrong placed entrances are exits might trigger early, bosses start 
-    or platforms draw collusion in wrong spots. So be mindful and try to 
-    understand what the game tries to do.
+    or platforms draw collusion in wrong spots. Or might fail to load eniertly! So be 
+    mindful and try to understand what the game tries to do.
