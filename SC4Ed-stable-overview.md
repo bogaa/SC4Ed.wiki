@@ -20,7 +20,7 @@
 * [Block](https://github.com/bogaa/SC4Ed/wiki/Block-Editor) Editor 
 * [Scene](https://github.com/bogaa/SC4Ed/wiki/Scene-Editor) Editor 
 * [Event](https://github.com/bogaa/SC4Ed/wiki/Event-Editor) Editor
-* Property Editor
+* [Properties](https://github.com/bogaa/SC4Ed/wiki/Property-Editor) Editor
 
 **Special Key**
 
