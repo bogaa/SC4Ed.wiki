@@ -6,6 +6,7 @@ Here you can view and edit your tiles and collusion type.
 * At the bottom you can filter the view based on collusion type.
 * To edit a tile just pick a color and draw into the tile view of the selected tile. 
 * Selected a tile and "Copy" it on a new selected location by pressing "Paste".
+* If current level uses tile animations the region with the animated tiles need to be edited externally as well!
 
 ![Tile Editor](https://github.com/bogaa/SC4Ed/assets/40161183/4d464d45-03c2-4c84-9b08-23d71f860f89)
 
