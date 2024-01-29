@@ -13,11 +13,13 @@ About collusion:
 * Every level has a collusion table by itself. It is not based on current tile-set used.
 * Check out how the types are used in the levels. Level 2 and 17 have special setups for background collusion. I will not explain them all here.
 
-    Run down of commonly used tiles:
+Here a view examples:
+    
     Platform(FG?) Are solid tiles
     Step(BG?) Are stair tiles
     Platform(BG?) special solid tiles used in a view levels..
 
+
 To arrange the tiles in the level you will need to arrange it in the [block](https://github.com/bogaa/SC4Ed/wiki/Block-Editor) Editor.
 
-To add new tiles you can also use external [tools](https://github.com/bogaa/SC4Ed/wiki/External-Tools).
+To add new tiles you can also use some external [tools](https://github.com/bogaa/SC4Ed/wiki/External-Tools).
