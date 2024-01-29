@@ -51,15 +51,19 @@
     Event positions are used to decide when to start sawing and give a initial value. 
     The handler first looks at number then position.
 
-### EventID and SubID
-    Here is a event [list](https://github.com/bogaa/SC4Ed/wiki/Event-List/_edit). 
-    I might update when more questions about editing arise.   
+### EventID and SubID 
+Here is a event [list](https://github.com/bogaa/SC4Ed/wiki/Event-List/_edit). I might update when more questions about editing arise.   
 
 ### Unknown
     This is always set to 3 
 
 ### Spawn Handler Info
-    There is a initial value set in what direction the events start spawning. Odd number entrances flip this value around. 
-    The handler can not start the list from the middle so the events are loaded till they meat with the player. 
-    So some events will screw things over. Exits might trigger early, bosses start or platforms draw collusion in wrong spots. 
-    So be mindful and try to understand what the game tries to do.
+    There is a initial value set in what direction the events start spawning. 
+    Odd number entrances flip this value around. So use the right entrance number! 
+    
+    The handler can not start the list from the middle! 
+    And the events are loaded till they meet with the player. 
+    
+    Problems with wrong placed entrances are exits might trigger early, bosses start 
+    or platforms draw collusion in wrong spots. So be mindful and try to 
+    understand what the game tries to do.
