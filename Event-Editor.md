@@ -52,7 +52,7 @@
     The handler first looks at number then position.
 
 ### EventID and SubID 
-Here is a event [list](https://github.com/bogaa/SC4Ed/wiki/Event-List/_edit). I might update when more questions about editing arise.   
+Here is a event [list](https://github.com/bogaa/SC4Ed/wiki/Event-List). I might update when more questions about editing arise.   
 
 ### Unknown
     This is always set to 3 
