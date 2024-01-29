@@ -30,7 +30,7 @@
 * **D**    _Toggle LevelInfo_                       
 * **E**    _Toggle TileMapNumberView_                              
 * **T**    _Toggle EventView_                           
-* **Arrows**    _MoveScene and change selected values_
+* **↑↓←→**    _MoveScene and change selected values_
 * **Middle-Mouse-Button**    _relocateEvent_
 
 **Settings**
