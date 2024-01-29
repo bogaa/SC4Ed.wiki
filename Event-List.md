@@ -22,6 +22,7 @@ event_ID_14_PillarExit
 event_ID_15_Exit        
 event_ID_16_Crusher     
 event_ID_17_MovingPlatform  
+
     sub0:l-r 
     sub1:5b u-d 
     sub2:8b u-d fast 
@@ -29,23 +30,24 @@ event_ID_17_MovingPlatform
     sub4: 7b u-d slow 
     sub5: triangle 
     sub6: Z
-event_ID_18 smallHeart
-event_ID_19 bigHeart
-event_ID_1a dagger
-event_ID_1b axe
-event_ID_1c holyWater
-event_ID_1d cross
-event_ID_1e clock
-event_ID_1f rossery
-event_ID_20 potion
-event_ID_21 heart
-event_ID_22 monyBag
-event_ID_23 doulbe
-event_ID_24 tripple
-event_ID_25 smallMeat
-event_ID_26 bigMeat
-event_ID_27 orb
-event_ID_28 oneUp
+
+event_ID_18_smallHeart
+event_ID_19_bigHeart
+event_ID_1a_dagger
+event_ID_1b_axe
+event_ID_1c_holyWater
+event_ID_1d_cross
+event_ID_1e_clock
+event_ID_1f_rossery
+event_ID_20_potion
+event_ID_21_heart
+event_ID_22_monyBag
+event_ID_23_doulbe
+event_ID_24_tripple
+event_ID_25_smallMeat
+event_ID_26_bigMeat
+event_ID_27_orb
+event_ID_28_oneUp
 event_ID_29_cashValueDispl 
 event_ID_2a_Bosses            
 event_ID_2b_ironGate          
@@ -61,7 +63,21 @@ event_ID_34_MudMan
 event_ID_35_plant                 
 event_ID_36_SkellyHighFive        
 event_ID_37_CrubelingBlock        
-event_ID_38_AutoSpawner           
+event_ID_38_AutoSpawner   
+
+    SubID00_pillar          
+    SubID01_Medusa          
+    SubID02_Medusa          
+    SubID03_Zombie          
+    SubID04_waterSpitter    
+    SubID05_waterSpitter    
+    SubID06_waterSpitterJump
+    SubID07_eagles          
+    SubID08_grabingHand     
+    SubID09_bat             
+    SubID0a                 
+    SubID0b_graveDigger     
+        
 event_ID_39_bridgeRobe            
 event_ID_3a_fallingWoodBridge     
 event_ID_3b_turningPlatform       
@@ -77,7 +93,31 @@ event_ID_44_fallingStalactite
 event_ID_45_unused_fallingObj     
 event_ID_46_breakableStairs       
 event_ID_47_Unused                
-event_ID_48_hydraBossPlusMod7     
+event_ID_48_Multi
+
+    SubID00_HydraBoss         
+    SubID01_waterCurrent      
+    SubID02_Chandelire        
+    SubID03_exitBG            
+    SubID04_unused            
+    SubID05_SecretBlockGra    
+    SubID06_camaraLockTop     
+    SubID07_collusionMod7RoRoo
+    SubID08_BG_ScrollingUpDown
+    SubID09_FanceBG           
+    SubID0a_fastUpScrollBG    
+    SubID_0bBGMudDamag        
+    SubID_0cBGAqiuaduct01     
+    SubID_0cBGAqiuaduct01     
+    SubID_0cBGAqiuaduct01     
+    SubID_0fBGAqiuaduct02     
+    SubID10_DrawBubbles       
+    SubID_11                  
+    SubID_12                  
+    SubID_13                  
+    SubID_14_deathExitTourches
+    SubID_15_draculasSecret   
+   
 event_ID_49_fanceVains            
 event_ID_4a_TurningPlatformSpikes 
 event_ID_4b_unusedBat             
