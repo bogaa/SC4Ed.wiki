@@ -37,8 +37,10 @@
 **Settings**
 
     There is a check-mark for last ROM at startup. This will load the last level 
-    you been editing but disables a function to record a Entrance. (Bug) 
+    you been editing upon restart, but disables a function to record a Entrance. (Bug)
+    (A work around is to un-mark and reload. Or switch up the ROM for a reload) 
+    
     Beside this bug I never noticed other issues. The "Drop Offset" does 
-    just offset the item preview in the main window. You can use negative numbers.
+    offset the item preview in the main window. You can use negative numbers.
 
 ![EditorSettings](https://github.com/bogaa/SC4Ed/assets/40161183/d4c393fb-a702-40e2-94ed-094904a4a05e)
