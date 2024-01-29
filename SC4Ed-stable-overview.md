@@ -15,7 +15,7 @@
 * Settings (explained at the bottom here)
 
 **Editor Menu**
-* Palette Editor
+* [Palette](https://github.com/bogaa/SC4Ed/wiki/palette-editor) Editor
 * Tile Editor
 * Block Editor 
 * Scene Editor 
