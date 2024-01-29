@@ -1,15 +1,16 @@
 ### Stable editor overview
 
-Open a Super Castlevania US ROM from the File > Open dialog. _(Other ROMs have very limited support) _
-A ROM that is not expanded also has extra limitations.
-You can expand the ROM form the File > ExpandRom Dialog.
-Once the ROM is expanded you can save the file. Then when the editor is closed the ROM is saved to the disk. 
+    Open a Super Castlevania US ROM from the File > Open dialog. (Other ROMs have very limited support)
+    A ROM that is not expanded also has extra limitations.
+  
+    You can expand the ROM form the File > ExpandRom Dialog.
+    Once the ROM is expanded you can save the file. Then when the editor is closed the ROM is saved to the disk.
 
 **File Menu and Settings**
 
 * Open
 * Save/load
-* [ExpandROM]()
+* [ExpandROM](https://github.com/bogaa/SC4Ed/wiki/expandRom)
 * Run [Emulator](https://github.com/bogaa/SC4Ed/wiki/emulator)
 * Settings (Or click on the gears)
 
@@ -31,5 +32,10 @@ Once the ROM is expanded you can save the file. Then when the editor is closed t
 * **T**    _Toggle EventView_                           
 * **Arrows**    _MoveScene and change selected values_
 * **Middle-Mouse-Button**    _relocateEvent_
+
+**Settings**
+
+    There is a check mark for last ROM at startup. This will load the last level you been editing but disables a function to record a Entrance. 
+    Beside this bug I never noticed other issues. The "Drop Offset" does just offset the item preview in the main window. You can use negative numbers.
 
 ![EditorSettings](https://github.com/bogaa/SC4Ed/assets/40161183/d4c393fb-a702-40e2-94ed-094904a4a05e)
