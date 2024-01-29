@@ -16,7 +16,7 @@
 
 **Editor Menu**
 * [Palette](https://github.com/bogaa/SC4Ed/wiki/palette-editor) Editor
-* Tile Editor
+* [Tile](https://github.com/bogaa/SC4Ed/wiki/Tile-Editor) Editor
 * Block Editor 
 * Scene Editor 
 * Event Editor
