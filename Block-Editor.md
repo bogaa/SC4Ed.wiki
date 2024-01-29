@@ -9,12 +9,11 @@ The block editor (AKA meta-tile-editor) is used to arrange the 4x4 block arrange
 
 Attributes change the orientation of the tile or if it should go on top of the sprite layer and such..
 
-    TIP: Remember to use the arrow or space key while editing! If you need to repeat a action like setting attribute 
-    the last action can be repeated by pressing "space".
+    TIP: Remember to use the arrow or space key while editing! If you need to repeat a action 
+    like setting attribute the last action can be repeated by pressing "space".
     The same goes if you leave the cursor in the "Tile" or "Pal" viewer. Then Right-Click to select tiles and 
     use the arrow to quickly change the value. You can draw raws of tiles rather quick what would be tedious to do 
     by clicking into the panels. 
-
 
 
 ![Block Editor](https://github.com/bogaa/SC4Ed/assets/40161183/beff1f4f-c67d-47f3-b9b0-0bff944223c1)
