@@ -23,13 +23,13 @@ Once the ROM is expanded you can save the file. Then when the editor is closed t
 
 **Special Key**
 
-* **ESC** _Exit Internal Emulator _
-* **Page Up/Page Down** _Browse Levels _
-* **B** _Toggle Background _
-* **D** _Toggle LevelInfo _                       
-* **E** _Toggle TileMapNumberView _                              
-* **T** _Toggle EventView _                           
-* **Arrows** _MoveScene and change selected values_
-* **Middle-Mouse-Button** _relocateEvent _
+* **ESC**    _Exit Internal Emulator_ 
+* **Page Up/Page Down**    _Browse Levels_
+* **B**    _Toggle Background_
+* **D**    _Toggle LevelInfo_                       
+* **E**    _Toggle TileMapNumberView_                              
+* **T**    _Toggle EventView_                           
+* **Arrows**    _MoveScene and change selected values_
+* **Middle-Mouse-Button**    _relocateEvent_
 
 ![EditorSettings](https://github.com/bogaa/SC4Ed/assets/40161183/d4c393fb-a702-40e2-94ed-094904a4a05e)
