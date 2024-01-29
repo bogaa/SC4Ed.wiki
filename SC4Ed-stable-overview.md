@@ -12,7 +12,7 @@
 * Save/load
 * [ExpandROM](https://github.com/bogaa/SC4Ed/wiki/expandRom)
 * Run [Emulator](https://github.com/bogaa/SC4Ed/wiki/emulator)
-* Settings (Or click on the gears)
+* Settings (explained at the bottom here)
 
 **Editor Menu**
 * Palette Editor
