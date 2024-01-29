@@ -18,7 +18,7 @@
 * [Palette](https://github.com/bogaa/SC4Ed/wiki/palette-editor) Editor
 * [Tile](https://github.com/bogaa/SC4Ed/wiki/Tile-Editor) Editor
 * [Block](https://github.com/bogaa/SC4Ed/wiki/Block-Editor) Editor 
-* Scene Editor 
+* [Scene](https://github.com/bogaa/SC4Ed/wiki/Scene-Editor) Editor 
 * Event Editor
 * Property Editor
 
@@ -36,7 +36,7 @@
 
 **Settings**
 
-    There is a check mark for last ROM at startup. This will load the last level 
+    There is a check-mark for last ROM at startup. This will load the last level 
     you been editing but disables a function to record a Entrance. (Bug) 
     Beside this bug I never noticed other issues. The "Drop Offset" does 
     just offset the item preview in the main window. You can use negative numbers.
