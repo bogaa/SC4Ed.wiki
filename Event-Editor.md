@@ -34,16 +34,18 @@
     The mask feature is used for secondQuest/spritPriority.
     
 
-    Type 1: The mask feature is used the same way as in "Type" 2 events. **But it is a candle only.** As it spawns the ID 
-    is wrapped into the SubID of eventID 0x0e. 
-    For any event type when the supID range is a collectable it will be dropped on a kill. 
-    The money bag (ID 0x22) is special
+    Type 1: The mask feature is used the same way as in "Type" 2 events. 
+    The event is a candle. As it spawns the ID 
+    is wrapped into the SubID of eventID 0x0e is used as the main candleID. 
+    For any event type when the supID range is a collectable it will drop the 
+    collectable on a kill. The money bag (ID 0x22) is special
     since (0x62,0xA2,0xe2) are worth (300,500,700) instead of 200 points. 
 
 
-    Type 2: As mentioned the mask feature is used to keep track if the event spawned and the editor will pick a unique number 
-    for you when adding a new event. This event always appears in first or second quest and spawns reliably. It is keept
-    track off in the current level. For example Candles to not re-spawn so does this type. 
+    Type 2: As mentioned the mask feature is used to keep track of spawn state 
+    and the editor will pick a unique number for you when adding a new event. 
+    This event always appears in first or second quest and spawns reliably. 
+    For example Candles to not re-spawn and also not accidentally despawn. 
 
 ### Pos
     Event positions are used to decide when to start sawing and give a initial value. 
