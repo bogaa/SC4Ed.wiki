@@ -30,6 +30,13 @@ The values are explained in the picture bellow.
 
 ![ExitExplained](https://github.com/bogaa/SC4Ed/assets/40161183/8c21c712-efe0-4104-88d4-062ba94f08d1)
 
+
+***
+
+## Level
+    Here you can set some Level properties
+
+
 ***
 
 ## Cam Lock (Event ID 41)
