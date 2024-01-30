@@ -22,8 +22,10 @@
 
 ![Event Editor](https://github.com/bogaa/SC4Ed/assets/40161183/9a7cdc40-3ac8-4cb0-a002-cc73ece702c4)
 
+***
 
-**Event Info:**
+## Event Info:
+
 
 ### Mask?
     If event "Type" 0 is selected! This will be a bit mask for sprite priority and 
@@ -32,12 +34,14 @@
     xxxx PQxx P=Priority 0x08
               Q=Quest 0x04
 
+***
 
     If event "Type" 1 or 2 is selected! The mask is used as a index for spawn masking. 
     So there can not be 2 events on screen with the same mask.
     The editor will give you a unique number here when you add a event. 
     It is up to you to arrange them in some cases as needed. 
 
+***
 
 ### Type
     
@@ -46,19 +50,16 @@
     that direction. The mask feature is used for secondQuest/spritPriority.
     
 
-    Type 1: The mask feature is used the same way as in "Type" 2 events. 
-    The event is a candle. As it spawns the ID 
-    is wrapped into the SubID of eventID 0x0e. (CandleMainID)
- 
-    For any event type when the supID range is a collectable it will drop the 
-    collectable on a kill. The money bag (ID 0x22) is special
-    since (0x62,0xA2,0xe2) are worth (300,500,700) instead of 200 points. 
-
+    Type 1:  The event is a candle! The mask feature is used the same way as 
+    in "Type" 2 events. As it spawns the ID is moved to the SubID 
+    of eventID 0x0e. (CandleMainID) (Then spawned in slot bottom-up)
 
     Type 2: As mentioned the mask feature is used to keep track of spawn state 
     and the editor will pick a unique number for you when adding a new event. 
     This events always appears in first or second quest and spawns are reliably. 
     For example Candles do not re-spawn and also not accidentally de-spawn. 
+
+***
 
 ### Pos
     Event positions are used to decide when to start showing and give a initial value. 
@@ -66,9 +67,20 @@
 
 ### EventID and SubID 
 Here is a event [list](https://github.com/bogaa/SC4Ed/wiki/Event-List) I might update when more questions arise about editing.   
+    
+    For any event type when the supID range is a collectable it will drop the 
+    collectable on a kill. (Range in hex: 18-28, 58-68, 98-a8, d8-e8)
+    
+    The money bag (ID 0x22) is special
+    since (0x62,0xA2,0xe2) are worth (300,500,700) instead of 200 points. 
+
+
+***
 
 ### Unknown
     This is always set to 3 
+
+***
 
 ### Spawn Handler Info
     There is a initial value set in what direction the events start spawning. 
