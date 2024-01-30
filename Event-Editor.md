@@ -1,12 +1,24 @@
 **The editor itself is explained rather quick but this is a good time to learn about events (game-entity) and how they function.**
 
-* Left-Click to select a event.
-* Use "Prev Event" or "Next Event" to travers them in order the game will see them.
-* Use "Sort Event" to order the events. (The direction to order is based on the level type.. what is wrong but works for most things)
-* **Middle-Mouse-Button** to move selected event to current position.
-* Hold **Right-Mouse-Button** on the main window panel to move the view around. (Also use arrow or sliders)
-* A selected event can be cloned with "Add Event" or removed with "Delete Event". Available events are shown at the top. 
-* Just remember when the "Event" number is not in order the game will get in trouble while spawning. (Don't forget sorting!)
+
+|Buttons| What it is used for|
+|-------------------|--------------------------------------------------------------------------------------------------------|
+|Left-Click|To select a event in main panel|
+|"Prev Event" | To Travers events in order the game will see them backwards|
+|"Next Event" | To Travers events in order the game will see them forwards|
+|"Sort Event" | Order Events. (The direction to order is based on the level type.. wrong but works!)|
+|Middle-Mouse-Button| Move selected event to current position|
+|Right-Mouse-Button | Hold on the main window panel to move the view around. (Also use arrow keys or sliders)
+|"Add Event" | A selected event can be cloned |
+|"Delete Event" | A selected event can be deleted |
+
+
+    Tip: Available events are shown at the top.  
+    Then remember when the "Event" number is not in 
+    order the game will get in trouble while 
+    spawning. (Don't forget sorting!)
+
+***
 
 ![Event Editor](https://github.com/bogaa/SC4Ed/assets/40161183/9a7cdc40-3ac8-4cb0-a002-cc73ece702c4)
 
