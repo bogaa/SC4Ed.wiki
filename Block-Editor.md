@@ -13,11 +13,13 @@ The block editor (AKA meta-tile-editor) is used to arrange the 4x4 block arrange
 
 Attributes change the orientation of the tile or the layer the sprites are rendered on.
 
-    TIP: Remember to use the arrow or space key while editing! If you need to repeat a action 
-    like setting attribute the last action can be repeated by pressing "space".
-    The same goes if you leave the cursor in the "Tile" or "Pal" viewer. Then Right-Click to select tiles and 
-    use the arrow-keys to quickly change the value. You can draw some raw of tiles rather quick what would be tedious to do 
-    by clicking into the panels. 
+    TIP: Remember to use the arrow or space key while editing! If you 
+    need to repeat a action like setting attribute the last action 
+    can be repeated by pressing "space".
+    The same goes if you leave the cursor in the "Tile" or "Pal" viewer. 
+    Then Right-Click to select tiles and use the arrow-keys to quickly 
+    change the value. You can draw some raw of tiles rather quick what 
+    would be tedious to do by clicking into the panels. 
 
 ***
 
