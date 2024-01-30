@@ -29,9 +29,7 @@
 
 ***
 
-**Special Key**
-
-|Column 1|Column 2|
+|Special Key| Use|
 |------------------------|-----------------------------------------|
 | **ESC**                |  _Exit Internal Emulator_ |
 | **Page Up/Page Down**  |  _Browse Levels_ |
