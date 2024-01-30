@@ -69,7 +69,8 @@
 
 ***
 
-Here is a event [list](https://github.com/bogaa/SC4Ed/wiki/Event-List) I might update it when more questions arise about editing.   
+Here is a event [list](https://github.com/bogaa/SC4Ed/wiki/Event-List). 
+I might update it when more questions arise about editing.   
 
 ***
     
