@@ -1,4 +1,4 @@
-This editor explains itself very well. Right-click in the Block-Panel or Scene-Panel to select, Left click to replace/draw in the Scene-Panel. The check-mark to "Refresh Main" is to not find blocks in the Block-View-Panel. 
+This editor explains itself very well. Right-click in the Block-Panel or Scene-Panel to select, left click to replace/draw in the Scene-Panel. The check-mark to "Refresh Main" is to not find blocks in the Block-View-Panel. 
 
 ***
 
