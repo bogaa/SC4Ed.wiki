@@ -20,9 +20,29 @@
 
 ## Entrances
 
+The "Record" button is used along the [Emulator](https://github.com/bogaa/SC4Ed/wiki/emulator) and you can read there how to use it.
+The values are explained in the picture bellow. 
+
+    Tip: The internal emulator always starts the current level with entrance 0. 
+    If you like to test a other entrance, set the "Death Entrance" to the
+    entrance number you like to test! Then run the emulator and die
+    to spawn at the entrance you like to go. 
 
 ![ExitExplained](https://github.com/bogaa/SC4Ed/assets/40161183/8c21c712-efe0-4104-88d4-062ba94f08d1)
 
-## Cam Lock Event ID 41
+***
+
+## Cam Lock (Event ID 41)
+  
+    Camera lock usually come in pairs. The "Direction" and "StValue" is switched to set the camera 
+    in both directions according to the players movement.
+    You set the address to compare against Ypos or Xpos
+    Then set a proper compare Value. I use the event viewer to find a position in the main-panel.
+    
+    Look at the picture bellow and view existing camera locks and try to make sense of it.
+    It might be hard to wrap your head around to set this compare table properly.
+
+    Every level has a compare table by itself so no worries you do not overwrite anything!
+
 ![campLock explained](https://github.com/bogaa/SC4Ed/assets/40161183/6ac0c57c-4c4d-47b5-9396-527de78c9794)
 
