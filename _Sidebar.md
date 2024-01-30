@@ -16,4 +16,6 @@
 
 [ExpandROM](https://github.com/bogaa/SC4Ed/wiki/expandRom)
 
+[Tools](https://github.com/bogaa/SC4Ed/wiki/External-Tools)
+
 
