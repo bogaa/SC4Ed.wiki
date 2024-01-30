@@ -6,6 +6,9 @@
     You can expand the ROM form the File > ExpandRom Dialog.
     Once the ROM is expanded you can save the file. Then when the editor is closed the ROM is saved to the disk.
 
+
+***
+
 **File Menu**
 
 * Open
@@ -14,6 +17,8 @@
 * Run [Emulator](https://github.com/bogaa/SC4Ed/wiki/emulator)
 * Settings (explained at the bottom here)
 
+***
+
 **Editor Menu**
 * [Palette](https://github.com/bogaa/SC4Ed/wiki/palette-editor) Editor
 * [Tile](https://github.com/bogaa/SC4Ed/wiki/Tile-Editor) Editor
@@ -21,6 +26,8 @@
 * [Scene](https://github.com/bogaa/SC4Ed/wiki/Scene-Editor) Editor 
 * [Event](https://github.com/bogaa/SC4Ed/wiki/Event-Editor) Editor
 * [Properties](https://github.com/bogaa/SC4Ed/wiki/Property-Editor) Editor
+
+***
 
 **Special Key**
 
@@ -33,6 +40,8 @@
 * **SPACE**    _repeat Last Action_                          
 * **↑↓←→**    _MoveScene and change selected values_
 * **Middle-Mouse-Button**    _relocateEvent_
+
+***
 
 **Settings**
 
