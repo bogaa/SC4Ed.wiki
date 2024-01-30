@@ -21,6 +21,6 @@ Here a view examples:
     Platform(BG?) special solid tiles used in a view levels..
 
 
-To arrange the tiles in the level you will need to arrange it in the [block](https://github.com/bogaa/SC4Ed/wiki/Block-Editor) Editor.
+To arrange the tiles in the level you will need to arrange it in the block Editor.
 
 To add new tiles you can also use some external [tools](https://github.com/bogaa/SC4Ed/wiki/External-Tools).
