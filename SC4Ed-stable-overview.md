@@ -31,15 +31,17 @@
 
 **Special Key**
 
-* **ESC**    _Exit Internal Emulator_ 
-* **Page Up/Page Down**    _Browse Levels_
-* **B**    _Toggle Background_
-* **D**    _Toggle LevelInfo_                       
-* **E**    _Toggle TileMapNumberView_                              
-* **T**    _Toggle EventView_   
-* **SPACE**    _repeat Last Action_                          
-* **↑↓←→**    _MoveScene and change selected values_
-* **Middle-Mouse-Button**    _relocateEvent_
+|Column 1|Column 2|
+|------------------------|-----------------------------------------|
+| **ESC**                |  _Exit Internal Emulator_ |
+| **Page Up/Page Down**  |  _Browse Levels_ |
+| **B**                  |  _Toggle Background_ |
+| **D**                  |  _Toggle LevelInfo_ |                    
+| **E**                  |  _Toggle TileMapNumberView_ |                              
+| **T**                  |  _Toggle EventView_ |  
+| **SPACE**              |  _repeat Last Action_ |                         
+| **↑↓←→**               |  _MoveScene and change selected values_ |
+| **Middle-Mouse-Button**|  _relocateEvent_ |
 
 ***
 
