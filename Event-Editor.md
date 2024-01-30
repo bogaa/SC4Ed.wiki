@@ -66,18 +66,23 @@
     The handler first looks at event-number then position.
 
 ### EventID and SubID 
-Here is a event [list](https://github.com/bogaa/SC4Ed/wiki/Event-List) I might update when more questions arise about editing.   
+
+***
+
+Here is a event [list](https://github.com/bogaa/SC4Ed/wiki/Event-List) I might update it when more questions arise about editing.   
+
+***
     
-    For any event type when the supID range is a collectable it will drop the 
-    collectable on a kill. (Range in hex: 18-28, 58-68, 98-a8, d8-e8)
+    For any event type when the supID-range is a collectable-range it will drop the 
+    collectable on a kill. (Collectable range in hex: 18-28, 58-68, 98-a8, d8-e8)
     
     The money bag (ID 0x22) is special
     since (0x62,0xA2,0xe2) are worth (300,500,700) instead of 200 points. 
 
-
 ***
 
 ### Unknown
+    
     This is always set to 3 
 
 ***
@@ -90,5 +95,5 @@ Here is a event [list](https://github.com/bogaa/SC4Ed/wiki/Event-List) I might u
     And the events are loaded till they meet with the player. 
     
     Problems with wrong placed entrances are exits might trigger early, bosses start 
-    or platforms draw collusion in wrong spots. Or might fail to load eniertly! So be 
-    mindful and try to understand what the game tries to do.
+    or platforms draw collusion in wrong spots. Or events might fail to load till you move 
+    in the other direction! So be mindful and try to understand what the game tries to do.
