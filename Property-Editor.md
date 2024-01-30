@@ -38,9 +38,10 @@ The values are explained in the picture bellow.
 |---------------------|---------------------------------------------------------------------------------------|
 | Timer | Set current level time |
 | Level Type | Set current scene size and functionality. Browse levels to see the types. Here some example. |
-|       Type 9 | 16x1 Left to right scene very commonly used. |
-|       Type 2 | 16x4 Here we will have free camera scrolling. |
-|       Type 5 | This is a mode7 scene and it will break your ROM when you change a common level to this! BUG! |
+| Type 9 | 16x1 Left to right scene very commonly used. |
+| Type 2 | 16x4 Here we will have free camera scrolling. |
+| Type 5 | This is a mode7 scene and it will break your ROM when you change a common level to this! BUG! |
+|||
 | Death Level | In case you die in this level you will be send there. |
 | Continue Level | In case you game over in this level you will be send there. |
 | Music Track | Select Music |
