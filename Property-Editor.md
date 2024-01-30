@@ -2,10 +2,12 @@
 ## The workaround is to make backup ROMs what you should do anyway. If you like to set it back to initial values I made a [patch](https://www.dropbox.com/s/effwb2ehb5kg899/DoublePropertyFix.ips?dl=0) for it. 
 
 ***
-    
-    Player Box: Setting some property of the player.  (Selfexplaining)
 
-## Exit (Event ID 15)
+## Player Box 
+    
+    Setting some property of the player.  (Selfexplaining)
+
+## Exit Box (Event ID 15)
 
     In the Event Editor you find/select a subID of EventID15 then select the same 
     subID in the Properties menu.
@@ -13,12 +15,12 @@
     Set "cmpValue" of the position where the exit should trigger.
     Choose "Exit Num" of the exit in the Transition box you like to use.
 
-## Level Transition
+## Level Transition Box
 
     Make sure you got the "Exit Num" of the event in the Exit-Box to match. 
     Then select the Stage and Entrance you like to go to.
 
-## Entrances
+## Entrances Box 
 
 The "Record" button is used along the [Emulator](https://github.com/bogaa/SC4Ed/wiki/emulator) and you can read there how to use it.
 The values are explained in the picture bellow. 
@@ -33,7 +35,7 @@ The values are explained in the picture bellow.
 
 ***
 
-## Level
+## Level Box
 | Set level property | What it is for|
 |---------------------|---------------------------------------------------------------------------------------|
 | Timer | Set current level time |
@@ -48,7 +50,7 @@ The values are explained in the picture bellow.
 | Event Direction | Set default event direction for this level 0 = Right, 1 = Left, 2 = Down, 3 = UP|
 ***
 
-## Cam Lock (Event ID 41)
+## Cam Lock Box (Event ID 41)
   
     Camera lock usually come in pairs. The "Direction" and "StValue" is switched to set the camera 
     in both directions according to the players movement.
