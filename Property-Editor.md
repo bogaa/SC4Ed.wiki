@@ -45,7 +45,7 @@ The values are explained in the picture bellow.
 | Death Level | In case you die in this level you will be send there. |
 | Continue Level | In case you game over in this level you will be send there. |
 | Music Track | Select Music |
-| Event Direction | Set default direction for this level 0 = Right, 1 = Left, 2 = Down, 3 = UP|
+| Event Direction | Set default event direction for this level 0 = Right, 1 = Left, 2 = Down, 3 = UP|
 ***
 
 ## Cam Lock (Event ID 41)
