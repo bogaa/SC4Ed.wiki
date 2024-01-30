@@ -8,6 +8,10 @@ Here you can view and edit your tiles and collusion type.
 * Selected a tile and "Copy" it on a new selected location by pressing "Paste".
 * If current level uses tile animations the region with the animated tiles need to be edited externally as well!
 
+
+***
+
+
 ![Tile Editor](https://github.com/bogaa/SC4Ed/assets/40161183/4d464d45-03c2-4c84-9b08-23d71f860f89)
 
 About collusion:
@@ -19,6 +23,11 @@ Here a view examples:
     Platform(FG?) Are solid tiles
     Step(BG?) Are stair tiles
     Platform(BG?) special solid tiles used in a view levels..
+
+
+
+***
+
 
 
 To arrange the tiles in the level you will need to arrange it in the block Editor.
