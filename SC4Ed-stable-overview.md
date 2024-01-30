@@ -9,7 +9,7 @@
 **File Menu**
 
 * Open
-* Save/load
+* Save/load (most levels can be backed up as a *.scl file)
 * [ExpandROM](https://github.com/bogaa/SC4Ed/wiki/expandRom)
 * Run [Emulator](https://github.com/bogaa/SC4Ed/wiki/emulator)
 * Settings (explained at the bottom here)
