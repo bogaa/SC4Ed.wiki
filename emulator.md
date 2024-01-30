@@ -1,5 +1,12 @@
+
+***
+
 ## External Emulator
 Select emulator path to lunch and test your hack when clicking on the green arrow in the icon bar. (BSNES, SNES9X work once selected..)
+
+
+***
+
 
 ## Internal Emulator
 Keyboard or JoyPad-Buttons can be assigned in the "Internal Emulator Settings" found in the File Dialog. (Self-explaining) 
