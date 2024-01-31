@@ -22,8 +22,9 @@
 
 ## Entrances Box 
 
-The "Record" button is used along the [Emulator](https://github.com/bogaa/SC4Ed/wiki/emulator) and you can read there how to use it.
-The values are explained in the picture bellow. 
+The "Record" button is used along the [Internal Emulator](https://github.com/bogaa/SC4Ed/wiki/emulator). Entrance Recording is explained there.
+The values are explained in the picture bellow. The ode numbered entrances should be on the opposition side of the even once. Since
+the events (spawns) start loading from the opposite side of the list.
 
     Tip: The internal emulator always starts the current level with entrance 0. 
     If you like to test a other entrance, set the "Death Entrance" to the
