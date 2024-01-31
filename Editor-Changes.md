@@ -1,0 +1,1 @@
+I made the events show up as they would in the game reworked the GUI a bit.
